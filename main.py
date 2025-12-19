@@ -12,4 +12,4 @@ app.add_middleware(
     allow_credentials=True,
     allow_methods=["*"],)
 
-app.include_router(math_router, prefix="/math", tags=["math"])
+app.include_router( math_router, prefix="/math", tags=["math"])
